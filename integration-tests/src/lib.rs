@@ -16,8 +16,8 @@ use tokio::task::JoinHandle;
 use zksync_os_object_store::{ObjectStoreConfig, ObjectStoreMode};
 use zksync_os_server::config::{
     BatchVerificationConfig, Config, FakeFriProversConfig, FakeSnarkProversConfig, GeneralConfig,
-    GenesisConfig, ProverApiConfig, ProverInputGeneratorConfig, RpcConfig, SequencerConfig,
-    StatusServerConfig,
+    GenesisConfig, NetworkConfig, ProverApiConfig, ProverInputGeneratorConfig, RpcConfig,
+    SequencerConfig, StatusServerConfig,
 };
 use zksync_os_state_full_diffs::FullDiffsState;
 
@@ -230,6 +230,7 @@ impl Tester {
 
         let mut config = Config {
             general_config,
+            network_config: Default::default(),
             genesis_config: GenesisConfig {
                 genesis_input_path: Some(
                     concat!(env!("WORKSPACE_DIR"), "/genesis/genesis.json").into(),
