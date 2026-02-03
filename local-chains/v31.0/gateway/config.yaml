@@ -1,0 +1,15 @@
+genesis:
+  bridgehub_address: '0x9106ce9c706fb5134800dd76a814a98b1a05e8b2'
+  bytecode_supplier_address: '0xc870a082e6bfa07995a6c37c8b1f80b69619e247'
+  genesis_input_path: ./local-chains/v31.0/genesis.json
+  chain_id: 506
+l1_sender:
+  operator_commit_sk: '0x77a68700320133ebaeb67b85f2593618e589eac3cf2fd45ce6cbd43eb33f3f5f'
+  operator_prove_sk: '0x6e44644b645605cb9f83dd82deae51888f5ab61dc69fad5d7b04a6f839ba8954'
+  operator_execute_sk: '0xe6f419c55bb63bc6cb14e397062fd358d0e9330bdb09a51a66c6ada56db8fc18'
+rpc:
+  address: 0.0.0.0:3052
+external_price_api_client:
+  source: Forced
+  forced_prices:
+    '0x0000000000000000000000000000000000000001': 3000

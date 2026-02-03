@@ -1,12 +1,12 @@
 genesis:
-  bridgehub_address: '0xb58a3a92f08957d4a52657a15bcc43a994d90ad3'
-  bytecode_supplier_address: '0x0621dc37f4865853c56e1b89c54a0bd259ad1644'
+  bridgehub_address: '0x9106ce9c706fb5134800dd76a814a98b1a05e8b2'
+  bytecode_supplier_address: '0xc870a082e6bfa07995a6c37c8b1f80b69619e247'
   genesis_input_path: ./local-chains/v31.0/genesis.json
   chain_id: 6565
 l1_sender:
-  operator_commit_sk: '0x0b38b2a80b3322b02ad655218dae0b308fac0b95868c405fbf8f2cb87895b811'
-  operator_prove_sk: '0x10ee43782eeef25b51c973832bff3647b03af8ad780c3690709b384dac7168cb'
-  operator_execute_sk: '0xefefff2a1faff588e6a7ff6da743592419d0833e9e53755fc08692077f5f2a5b'
+  operator_commit_sk: '0xcb6a7b66636f303387eb6dd14d184546d5045068a52a9bf4ddb1e34ed0eee8bb'
+  operator_prove_sk: '0xe911c09537afd7990285c0bda85074e2537cb6e79c083facd99dfc256307b067'
+  operator_execute_sk: '0xd9995f6cb76f2117f2e759ef025f36ad8bf9b7ce6fda212047d07b26b52494bf'
 external_price_api_client:
   source: Forced
   forced_prices:
