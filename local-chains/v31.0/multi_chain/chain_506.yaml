@@ -1,5 +1,6 @@
 general:
   ephemeral: true
+  ephemeral_state: ./local-chains/v31.0/gateway-state.tar.gz
 genesis:
   bridgehub_address: '0x9106ce9c706fb5134800dd76a814a98b1a05e8b2'
   bytecode_supplier_address: '0xc870a082e6bfa07995a6c37c8b1f80b69619e247'
