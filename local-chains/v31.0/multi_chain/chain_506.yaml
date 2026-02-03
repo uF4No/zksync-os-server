@@ -2,14 +2,14 @@ general:
   ephemeral: true
   ephemeral_state: ./local-chains/v31.0/gateway-state.tar.gz
 genesis:
-  bridgehub_address: '0x9106ce9c706fb5134800dd76a814a98b1a05e8b2'
-  bytecode_supplier_address: '0xc870a082e6bfa07995a6c37c8b1f80b69619e247'
+  bridgehub_address: '0x5b0073db93331e4077fc48ad9a1a634326a054e4'
+  bytecode_supplier_address: '0xc65dae1c556af64a58db3ba8b9d29f2e9556d9fb'
   genesis_input_path: ./local-chains/v31.0/genesis.json
   chain_id: 506
 l1_sender:
-  operator_commit_sk: '0x77a68700320133ebaeb67b85f2593618e589eac3cf2fd45ce6cbd43eb33f3f5f'
-  operator_prove_sk: '0x6e44644b645605cb9f83dd82deae51888f5ab61dc69fad5d7b04a6f839ba8954'
-  operator_execute_sk: '0xe6f419c55bb63bc6cb14e397062fd358d0e9330bdb09a51a66c6ada56db8fc18'
+  operator_commit_sk: '0x535dda26cf7bc8255bbed01261836d82f6125abd31ebe21ab59bedd2dae7249c'
+  operator_prove_sk: '0x7ba9d0087fc8b01d8918aa2aae3387d018e191ecbf34c31bc8884e0c6478e1a9'
+  operator_execute_sk: '0xb696fe08144b7908a28277286e3c884ef981981749203c984fa8cded1d773bfa'
 rpc:
   address: 0.0.0.0:3052
 external_price_api_client:
