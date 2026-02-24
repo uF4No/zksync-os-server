@@ -8,11 +8,12 @@ Configuration for running multiple ZKsync OS chains against a shared L1.
 |-------------------|----------|----------|
 | `chain_6565.yaml` | 6565     | 3050     |
 | `chain_6566.yaml` | 6566     | 3051     |
+| `chain_6567.yaml` | 6567     | 3052     |
 
 ## Quick Start
 
 ```bash
-# Use script to launch in-memory L1 and two nodes for both chains
+# Use script to launch in-memory L1 and three nodes for all chains
 ./run_local.sh ./local-chains/v31.0/multi_chain
 ```
 
@@ -21,6 +22,7 @@ Configuration for running multiple ZKsync OS chains against a shared L1.
 For complete list of keys and wallet addresses, check:
 * [wallets_6565.yaml](./wallets_6565.yaml)
 * [wallets_6566.yaml](./wallets_6566.yaml)
+* [wallets_6567.yaml](./wallets_6567.yaml)
   for the corresponding chain.
 
 ## Contract Addresses
@@ -28,6 +30,7 @@ For complete list of keys and wallet addresses, check:
 For contract addresses, please refer to `genesis` section of:
 * [chain_6565.yaml](./chain_6565.yaml)
 * [chain_6566.yaml](./chain_6566.yaml)
+* [chain_6567.yaml](./chain_6567.yaml)
   for the corresponding chain.
 
 ## Versions
